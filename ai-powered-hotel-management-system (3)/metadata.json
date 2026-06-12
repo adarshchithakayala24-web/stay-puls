@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Hotel Management System",
+  "description": "A complete premium AI-Powered Hotel Management System featuring rooms search, user reservations, billing, admin analytics, and an integrated AI Concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
